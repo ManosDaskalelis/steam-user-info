@@ -1,0 +1,560 @@
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:74h]
+	[Last time played: 06/02/2026 9:27:42 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:74h]
+	[Last time played: 06/02/2026 9:27:42 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:74h]
+	[Last time played: 06/02/2026 9:27:42 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:74h]
+	[Last time played: 06/02/2026 9:27:42 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:74h]
+	[Last time played: 06/02/2026 9:27:42 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:78h]
+	[Last time played: 09/02/2026 9:31:08 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================
+[Game: Black Desert]
+	[overall playtime is:1238h]
+	[Last time played: 25/05/2023 11:58:53 AM]
+====================================================
+[Game: PUBG: BATTLEGROUNDS]
+	[overall playtime is:801h]
+	[Last time played: 09/08/2023 7:06:31 PM]
+====================================================
+[Game: Rust]
+	[overall playtime is:450h]
+	[Last time played: 03/11/2023 9:20:12 PM]
+====================================================
+[Game: Tom Clancy's Rainbow Six® Siege X]
+	[overall playtime is:397h]
+	[Last time played: 31/10/2020 11:24:20 PM]
+====================================================
+[Game: Battlefield™ 2042]
+	[overall playtime is:227h]
+	[Last time played: 10/10/2025 6:18:39 PM]
+====================================================
+[Game: ELDEN RING]
+	[overall playtime is:136h]
+	[Last time played: 18/01/2026 10:47:21 PM]
+====================================================
+[Game: Arma 3]
+	[overall playtime is:97h]
+	[Last time played: 13/07/2023 7:59:32 PM]
+====================================================
+[Game: FINAL FANTASY XIV Online]
+	[overall playtime is:94h]
+	[Last time played: 11/10/2023 9:40:49 PM]
+====================================================
+[Game: Valheim]
+	[overall playtime is:83h]
+	[Last time played: 05/05/2023 7:26:35 PM]
+====================================================
+[Game: Terraria]
+	[overall playtime is:80h]
+	[Last time played: 17/02/2026 12:06:00 PM]
+====================================================
+[Game: Sekiro™: Shadows Die Twice]
+	[overall playtime is:65h]
+	[Last time played: 26/10/2023 8:38:42 PM]
+====================================================
+[Game: Enshrouded]
+	[overall playtime is:64h]
+	[Last time played: 06/02/2026 8:00:54 PM]
+====================================================
+[Game: DARK SOULS™ III]
+	[overall playtime is:62h]
+	[Last time played: 16/10/2023 10:41:25 PM]
+====================================================
+[Game: Clair Obscur: Expedition 33]
+	[overall playtime is:62h]
+	[Last time played: 26/12/2025 7:14:39 PM]
+====================================================
+[Game: Forza Horizon 5]
+	[overall playtime is:49h]
+	[Last time played: 11/01/2023 8:58:21 PM]
+====================================================
+[Game: SCUM]
+	[overall playtime is:48h]
+	[Last time played: 14/12/2025 9:05:12 PM]
+====================================================
+[Game: Horizon Zero Dawn™ Complete Edition]
+	[overall playtime is:42h]
+	[Last time played: 06/05/2024 10:35:35 PM]
+====================================================
+[Game: Sea of Thieves]
+	[overall playtime is:37h]
+	[Last time played: 02/02/2023 9:27:32 PM]
+====================================================
+[Game: ARK: Survival Evolved]
+	[overall playtime is:36h]
+	[Last time played: 29/11/2020 10:26:14 PM]
+====================================================
+[Game: Tales of ARISE]
+	[overall playtime is:35h]
+	[Last time played: 06/07/2023 2:55:50 PM]
+====================================================

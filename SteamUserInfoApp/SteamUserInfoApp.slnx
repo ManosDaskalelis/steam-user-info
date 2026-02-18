@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SteamUserInfoProvider/SteamUserInfoProvider.csproj" Id="aa0cb8c1-96ab-49b5-8429-36c9f9a38d30" />
+  <Project Path="SteamUserInfoApp.csproj" />
+</Solution>
